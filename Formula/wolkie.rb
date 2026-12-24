@@ -4,29 +4,29 @@
 class Wolkie < Formula
   desc "CLI for the Wolkie cloud platform"
   homepage "https://wolkie.app"
-  version "0.15.0"
+  version "0.16.0"
 
   on_macos do
     on_arm do
-      url "https://wolkie.app/releases/0.15.0/wolkie-darwin-arm64.tar.gz"
-      sha256 "95f8197e5d373975c7060387e9ec6df856d3e47b796dbb2b5d155dc25f7d2e7d"
+      url "https://wolkie.app/releases/0.16.0/wolkie-darwin-arm64.tar.gz"
+      sha256 "f04de65bd6c7d0b7866d3ba3984b5f01671ab0c32de4142b4d07a7427eb5a49f"
     end
 
     on_intel do
-      url "https://wolkie.app/releases/0.15.0/wolkie-darwin-amd64.tar.gz"
-      sha256 "060bfbf4d7db7a23628e3707f48870d311f72d973b14f118c05434bfa671a676"
+      url "https://wolkie.app/releases/0.16.0/wolkie-darwin-amd64.tar.gz"
+      sha256 "2176db37c84dc2548fe1dc98616e8110bd0995df787b0ab154b22511c036875f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://wolkie.app/releases/0.15.0/wolkie-linux-arm64.tar.gz"
-      sha256 "8f872e4523c7cabc93a0377bbe8899b5bf14e0dc8dee1714251a216278c82004"
+      url "https://wolkie.app/releases/0.16.0/wolkie-linux-arm64.tar.gz"
+      sha256 "0a86e14a60105b76ddf7aafd0634ae81e22d244ba8fb5dd71ffaead52b951087"
     end
 
     on_intel do
-      url "https://wolkie.app/releases/0.15.0/wolkie-linux-amd64.tar.gz"
-      sha256 "88508652714d8e3e5f8a7e230606c55b54b9cb6b8df0373cdde48d56a62cd7ac"
+      url "https://wolkie.app/releases/0.16.0/wolkie-linux-amd64.tar.gz"
+      sha256 "efbfca3f2610900e35c20c0f307c2f4c3f672c14237ab925e0f8547c97e27d79"
     end
   end
 
